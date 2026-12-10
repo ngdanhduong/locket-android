@@ -1,0 +1,34 @@
+{
+  "target": {
+    "packageName": "com.locket.Locket",
+    "versionName": "1.247.3",
+    "versionCode": 636,
+    "minSdk": 27,
+    "targetSdk": 36
+  },
+  "toolchain": {
+    "morpheCliRepo": "MorpheApp/morphe-cli",
+    "morpheCliTag": "v2.7.0-dev.2",
+    "morpheCliJar": "morphe-desktop-2.7.0-dev.2-all.jar",
+    "patchesRepo": "k4z3x0r/kazexor-patches",
+    "patchesTag": "v1.82.1",
+    "patchesFile": "patches-1.82.1.mpp"
+  },
+  "patchOptions": {
+    "High-quality media": {
+      "maxRecordingSeconds": 60,
+      "videoBitrateKbps": 0,
+      "videoResolutionPx": 1080,
+      "imageUploadSizePx": 1440,
+      "imageUploadQualityPercent": 92
+    }
+  },
+  "outputApk": "dist/Locket_1.247.3_kazexor_60s.apk",
+  "verifiedDevice": {
+    "model": "2404ARN45A (Redmi 13)",
+    "androidVersion": "15",
+    "abi": "arm64-v8a",
+    "patchesApplied": 137,
+    "patchesFailed": 0
+  }
+}

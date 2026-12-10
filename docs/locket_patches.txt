@@ -1,0 +1,2197 @@
+Index: 1042
+Name: Remove ads
+Description: Disables history feed ads, ad reporting, client-side ad eligibility gates, and Nimbus ad SDK startup. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1043
+Name: Always-on flash (hold icon)
+Description: Hold the camera flash icon to latch continuous hardware LED torch on across live preview, photo capture, and video recording, with automatic pause on review/background and 1-tap off. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: holdDelayMs
+	Description: How long to press and hold the camera flash icon to toggle continuous LED torch (200–1000 ms).
+	Required: false
+	Key: holdDelayMs
+	Default: 350
+	Possible values:
+		250 (250 ms (Quick))
+		350 (350 ms (Default))
+		500 (500 ms (Standard))
+		750 (750 ms (Long))
+	Type: String
+	
+	Title: autoOffAfterCapture
+	Description: Reset always-on flash back to off after taking a photo or video instead of re-arming automatically on return to the live viewfinder.
+	Required: false
+	Key: autoOffAfterCapture
+	Default: false
+	Type: String
+
+Index: 1044
+Name: Always show camera zoom button
+Description: Shows Locket's camera zoom button on every Android device, even without an ultra-wide lens (pairs with Extended zoom tap stops). [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1045
+Name: Auto-save sent moments
+Description: Automatically saves a clean copy of every photo and/or video Moment you send directly into DCIM/Locket without saving discarded retakes or avatars. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: autoSaveScope
+	Description: Choose which sent Moment media types are saved automatically to DCIM/Locket.
+	Required: false
+	Key: autoSaveScope
+	Default: all
+	Possible values:
+		all (Photos & Videos (Default))
+		photos (Photos only)
+		videos (Videos only)
+	Type: String
+
+Index: 1046
+Name: Boomerang & Photo-to-Video Reel Studio
+Description: Adds Studio #26 with pure Android hardware H.264 encoding for 2–5 photo Ken Burns/Crossfade MP4 Reels and smooth Forward-Reverse Video Boomerang loops saved to Movies/Locket. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultMotionStyle
+	Description: Transition animation preselected in the Boomerang & Photo Reel Studio.
+	Required: false
+	Key: defaultMotionStyle
+	Default: ken_burns
+	Possible values:
+		ken_burns (Ken Burns Zoom (Default))
+		crossfade (Smooth Crossfade)
+		polaroid_flip (Polaroid Flip)
+		film_flash (Vintage Film Flash)
+	Type: String
+
+Index: 1047
+Name: Live 4-Shot Burst Photobooth Camera
+Description: Arm sequential 2-shot or 4-shot live camera bursts (2×2 Grid, 4-Strip, or Polaroid Duo) that auto-compose a crisp 1440×1440 Photobooth directly onto the review screen. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultLayout
+	Description: Collage layout auto-composed when armed live burst completes.
+	Required: false
+	Key: defaultLayout
+	Default: grid_2x2
+	Possible values:
+		grid_2x2 (2×2 Grid (4 shots — Default))
+		strip_4 (4-Photo Film Strip (4 shots))
+		polaroid_duo (Polaroid Duo (2 shots))
+	Type: String
+	
+	Title: defaultTheme
+	Description: Border color used for auto-composed live Photobooth collages.
+	Required: false
+	Key: defaultTheme
+	Default: white
+	Possible values:
+		white (Classic White (Default))
+		black (Darkroom Black)
+		cream (Cream Film)
+		pink (Pastel Pink)
+	Type: String
+
+Index: 1048
+Name: Camera brightness boost
+Description: Adds a 1-tap max screen brightness boost (selfie fill-light / QR helper) in Settings and the camera viewfinder drawer. [Toggle in Settings: Live, default OFF]
+Enabled: true
+
+Index: 1049
+Name: Pro exposure (EV), focus ring & dual-lens filters
+Description: Adds live hardware EV exposure compensation (-2.0..+2.0 EV), a viewfinder EV button, an animated golden Tap-to-Focus reticle, and separate Front vs Back camera filter presets. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultExposureEvTenths
+	Description: Hardware EV exposure compensation in tenths (-20 = -2.0 EV .. 0 = Auto .. +20 = +2.0 EV).
+	Required: false
+	Key: defaultExposureEvTenths
+	Default: 0
+	Type: String
+	
+	Title: showExposureButton
+	Description: Displays an EV exposure cycle button inside the camera viewfinder drawer.
+	Required: false
+	Key: showExposureButton
+	Default: true
+	Type: String
+	
+	Title: showFocusRingHud
+	Description: Draws an animated iOS-style golden focus square when tapping the viewfinder.
+	Required: false
+	Key: showFocusRingHud
+	Default: true
+	Type: String
+	
+	Title: frontCameraFilterPreset
+	Description: Optional dedicated filter applied automatically when switching to the front camera.
+	Required: false
+	Key: frontCameraFilterPreset
+	Default: same
+	Possible values:
+		same (Same as active filter (Default))
+		none (Original (Off on selfie))
+		peach_glow (Peach Glow)
+		soft_pink (Soft Pink)
+		ios_vivid (iOS Vivid)
+		pastel_dream (Pastel Dream)
+		cpm35 (CPM35 Film)
+		d_classic (D Classic)
+	Type: String
+
+Index: 1050
+Name: Bluetooth headset shutter & shake gestures
+Description: Triggers hands-free camera capture via Bluetooth headset / remote buttons and adds foreground-only wrist-shake gestures (shutter, filter cycle, brightness boost). [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: headsetRemoteShutter
+	Description: Triggers camera capture when pressing headset hook, play/pause, or camera keys.
+	Required: false
+	Key: headsetRemoteShutter
+	Default: true
+	Type: String
+	
+	Title: shakeAction
+	Description: Action executed when shaking the device while Locket is in the foreground.
+	Required: false
+	Key: shakeAction
+	Default: off
+	Possible values:
+		off (Off (Default))
+		shutter (Capture photo (Shutter))
+		next_filter (Cycle next live filter)
+		brightness_boost (Toggle selfie brightness boost)
+	Type: String
+	
+	Title: shakeSensitivity
+	Description: Acceleration threshold required to trigger a wrist-shake gesture.
+	Required: false
+	Key: shakeSensitivity
+	Default: medium
+	Possible values:
+		light (Light)
+		medium (Medium (Default))
+		strong (Strong)
+	Type: String
+
+Index: 1051
+Name: Camera grid overlay
+Description: Draws a live composition grid (Rule of Thirds, 4x4, Golden Ratio, or Crosshair) and a quick toggle button on the viewfinder without appearing in captured photos. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: gridStyle
+	Description: Composition guide style drawn over the live camera preview (can be changed live in Locket Patches settings).
+	Required: false
+	Key: gridStyle
+	Default: thirds
+	Possible values:
+		thirds (Rule of thirds (3x3))
+		grid4 (4x4 grid)
+		golden (Golden ratio (phi))
+		crosshair (Center crosshair)
+	Type: String
+	
+	Title: gridOpacityPct
+	Description: Initial grid line opacity over the camera preview (15-90%, live customizable in settings).
+	Required: false
+	Key: gridOpacityPct
+	Default: 40
+	Type: String
+	
+	Title: showQuickToggle
+	Description: Displays a compact grid toggle button in the bottom-right corner of the camera viewfinder (tap to toggle, hold to switch style).
+	Required: false
+	Key: showQuickToggle
+	Default: true
+	Type: String
+
+Index: 1052
+Name: Camera orientation rotation
+Description: Unlocks automatic camera control rotation and orientation handling when holding the phone sideways. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1053
+Name: Camera roll home preview
+Description: Unlocks the live thumbnail preview of your latest Camera Roll photo on Locket's home camera screen. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1054
+Name: Cap camera photo resolution
+Description: Caps VisionCamera's default photo output fallback at 1440x1920 (FHD_4_3) instead of 12MP+ UHD_4_3 for ~4x faster photo capture and lower RAM usage. [Patch-time only]
+Enabled: true
+
+Index: 1055
+Name: CineStill 800T Halation, Light Leak & RGB FX
+Description: Applies authentic analog film optical effects to captured Locket snapshots: CineStill 800T crimson highlight Halation, warm Light Leaks, RGB Prism dispersion, or full pack. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: cinemaFxPreset
+	Description: Default analog optical effect applied to camera captures.
+	Required: false
+	Key: cinemaFxPreset
+	Default: off
+	Possible values:
+		off (Off (Default))
+		halation_800t (CineStill 800T Red Halation)
+		light_leak_warm (Vintage Warm Light Leak)
+		rgb_prism (RGB Prism Chromatic Edge)
+		cinestill_pack (CineStill Full Pack (Halation + Leak))
+	Type: String
+	
+	Title: cinemaFxIntensityPct
+	Description: Strength of Halation bloom, Light Leak warmth, or RGB prism separation (20–100%).
+	Required: false
+	Key: cinemaFxIntensityPct
+	Default: 70
+	Type: String
+
+Index: 1056
+Name: 3D LUT (.cube) cinema color grading
+Description: Applies built-in cinema 3D LUTs (Kodak 2383, Fuji Eterna, Tokyo Neon, Pastel Film) or user-imported .cube LUT files with live intensity control. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: lutPreset
+	Description: Initial 3D LUT applied to captured and uploaded photos.
+	Required: false
+	Key: lutPreset
+	Default: off
+	Possible values:
+		off (Off (Default))
+		kodak_2383 (Kodak 2383 Teal-Orange)
+		fuji_eterna (Fuji Eterna Cinema)
+		tokyo_neon (Tokyo Cyber Night)
+		pastel_dream (Pastel Film Soft)
+		custom_cube (Custom Imported .cube LUT)
+	Type: String
+	
+	Title: lutIntensityPct
+	Description: Initial blend intensity (10..100%) for 3D LUT grading.
+	Required: false
+	Key: lutIntensityPct
+	Default: 85
+	Type: String
+
+Index: 1057
+Name: Default back camera
+Description: Starts the main camera on the back lens instead of the front selfie camera. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1058
+Name: Doodle & privacy mosaic blur studio
+Description: Built-in touch photo editor to freehand draw, mosaic-blur sensitive faces or license plates, add text stamps & save straight to DCIM/Locket. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: mosaicBlockPx
+	Description: Pixelation block size for the privacy blur brush (12..48 px).
+	Required: false
+	Key: mosaicBlockPx
+	Default: 24
+	Type: String
+
+Index: 1059
+Name: Dual-Camera PiP mode (BeReal style)
+Description: Adds a BeReal-style 2-shot Front+Back Dual-Cam PiP capture pipeline (with viewfinder Dual toggle) and an interactive 2-photo Dual-Cam Studio supporting 4 corners, 4 border styles, and 1080×1080 export. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: pipCorner
+	Description: Default corner placement for the secondary PiP inset card.
+	Required: false
+	Key: pipCorner
+	Default: top_left
+	Possible values:
+		top_left (Top Left (Default))
+		top_right (Top Right)
+		bottom_left (Bottom Left)
+		bottom_right (Bottom Right)
+	Type: String
+	
+	Title: pipBorderStyle
+	Description: Default border style around the secondary PiP inset.
+	Required: false
+	Key: pipBorderStyle
+	Default: gold_glow
+	Possible values:
+		gold_glow (Gold / Accent Glow (Default))
+		white (Classic BeReal White)
+		polaroid (Mini Polaroid Frame)
+		dark (Matte Dark Rim)
+	Type: String
+	
+	Title: pipScalePct
+	Description: Relative width of the secondary PiP card (22–40% of photo width).
+	Required: false
+	Key: pipScalePct
+	Default: 30
+	Type: String
+	
+	Title: swapMainAndPip
+	Description: Uses the second shot as the full background and places the first shot inside the PiP inset.
+	Required: false
+	Key: swapMainAndPip
+	Default: false
+	Type: String
+
+Index: 1060
+Name: Real EXIF camera metadata & signature
+Description: Replaces static Leica/35mm header text with real device model & EXIF lens specs (focal length, aperture, ISO) plus optional corner photography signature. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: realExifMeta
+	Description: Prints real device model, focal length, aperture and ISO on Leica/35mm borders.
+	Required: false
+	Key: realExifMeta
+	Default: true
+	Type: String
+	
+	Title: signatureStyle
+	Description: Optional corner-safe signature overlay rendered even without a frame.
+	Required: false
+	Key: signatureStyle
+	Default: off
+	Possible values:
+		off (Off (Default))
+		minimal_mono (Minimal Mono)
+		leica_pill (Leica Red-Dot Pill)
+		film_script (Film Signature Script)
+	Type: String
+	
+	Title: signaturePosition
+	Description: Corner placement for photo signature (top-left avoids caption bar and date stamp).
+	Required: false
+	Key: signaturePosition
+	Default: top_left
+	Possible values:
+		top_left (Top Left (Default))
+		top_right (Top Right)
+		bottom_left (Bottom Left (Above Caption))
+	Type: String
+
+Index: 1061
+Name: Extra caption presets
+Description: Adds 8 decorative emoji & gradient caption cards (Fit check, Coffee run, On my way, Weekend, Good vibes, Photo dump, Sunset, Late night) to the caption picker. [Patch-time only]
+Enabled: true
+
+Index: 1062
+Name: Faster camera shutter
+Description: Uses fast preview snapshots on Android 14+ (API 34+) instead of full-capture takePhoto. Trades HDR/low-light quality for shutter speed. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1063
+Name: Faster photo fallback
+Description: Adds live JPEG quality control (60–100%) on VisionCamera's PhotoOutputOptions while keeping safe low-latency capture by default (opt-in ZSL speed mode available). [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultCameraJpegQuality
+	Description: Initial live JPEG quality returned by PhotoOutputOptions.getQuality() (60–100%).
+	Required: false
+	Key: defaultCameraJpegQuality
+	Default: 85
+	Possible values:
+		75 (75% (Fastest / smallest))
+		85 (85% (Default — balanced))
+		92 (92% (High quality))
+		100 (100% (Maximum))
+	Type: String
+	
+	Title: enableZslCapture
+	Description: Switches VisionCamera photo fallback from 'balanced' (MINIMIZE_LATENCY) to 'speed' (ZERO_SHUTTER_LAG). Keep OFF on Android 15–17 multi-lens devices (e.g. OnePlus/ColorOS) to prevent zoomed Photo preview freezes.
+	Required: false
+	Key: enableZslCapture
+	Default: false
+	Type: String
+
+Index: 1064
+Name: Fix Weather & Location overlays
+Description: Restores live Weather (MET Norway / wttr.in / Open-Meteo failover) and Location search (OpenStreetMap Photon / Nominatim) overlays broken by App Check on re-signed APKs. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1065
+Name: Force crisp JPEG uploads
+Description: Disables Android's WebP thumbnail down-conversion so Locket uploads crisp universal JPEG images matching iOS quality. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1066
+Name: Force-silent shutter
+Description: Forces the camera shutter completely silent even when Remote Config sets shutterSound="on" or on JP/KR regional defaults, without affecting capture callbacks. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1067
+Name: Granular caption overlay filters
+Description: Individually show or hide Music (Now Playing), Weather, Location, Star Review, Clock Time, and Decorative/Holiday caption cards in Locket's camera overlay drawer. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: showMusicCaption
+	Description: Includes the Now Playing Music caption card in the camera overlay drawer.
+	Required: false
+	Key: showMusicCaption
+	Default: true
+	Type: String
+	
+	Title: showWeatherCaption
+	Description: Includes the live Weather condition & temperature card in the overlay drawer.
+	Required: false
+	Key: showWeatherCaption
+	Default: true
+	Type: String
+	
+	Title: showLocationCaption
+	Description: Includes the Location place-tag card in the overlay drawer.
+	Required: false
+	Key: showLocationCaption
+	Default: true
+	Type: String
+	
+	Title: showReviewCaption
+	Description: Includes the 5-star Review rating card in the overlay drawer.
+	Required: false
+	Key: showReviewCaption
+	Default: true
+	Type: String
+	
+	Title: showTimeCaption
+	Description: Includes the live Clock Time stamp card in the overlay drawer.
+	Required: false
+	Key: showTimeCaption
+	Default: true
+	Type: String
+	
+	Title: showDecorativeCaptions
+	Description: Includes Locket's Decorative / Seasonal cards (Party Time, Good morning, Goodnight, OOTD, Miss you).
+	Required: false
+	Key: showDecorativeCaptions
+	Default: true
+	Type: String
+
+Index: 1068
+Name: 35mm Half-Frame Diptych camera
+Description: Adds an Olympus Pen F 35mm Half-Frame 2-shot split camera pipeline (17A | 18A) with Kodak sprockets, Classic Black & Minimal White frames, plus an interactive 2-photo Gallery Studio. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: halfFrameStyle
+	Description: Default border style for 35mm Half-Frame 2-in-1 diptychs.
+	Required: false
+	Key: halfFrameStyle
+	Default: kodak_sprocket
+	Possible values:
+		kodak_sprocket (Kodak 35mm Sprocket (Default))
+		classic_black (Classic Black Film)
+		minimal_white (Minimal White Gallery)
+	Type: String
+	
+	Title: halfFrameSwapSides
+	Description: Places Shot #2 on the left half (17A) and Shot #1 on the right half (18A).
+	Required: false
+	Key: halfFrameSwapSides
+	Default: false
+	Type: String
+
+Index: 1069
+Name: High-contrast outdoor camera HUD
+Description: Boosts camera HUD pill scrim opacity and WCAG AA contrast so zoom, timer, flash, and horizon overlays remain legible in direct sunlight. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1070
+Name: High-quality media
+Description: Uploads high-quality photos (92% WebP/JPEG, 1440px+), unlocks 1080p extended camera video recording, and loads full-res photos in History. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: imageUploadSizePx
+	Description: Square upload resolution for captured and gallery Moment photos (1020–2160 px). Note: 2160 px requires <= 92% quality to stay within Locket's storage upload limit.
+	Required: true
+	Key: imageUploadSizePx
+	Default: 1440
+	Possible values:
+		1020 (1020 px (Stock))
+		1440 (1440 px (Default))
+		1920 (1920 px (Full HD))
+		2160 (2160 px (4K — use <= 92% quality))
+	Type: File
+	
+	Title: imageUploadQualityPercent
+	Description: WebP/JPEG compression quality for Moment uploads (80–100%). 100% at 2160px exceeds Locket's storage file-size limit; 90–92% keeps 4K uploads working cleanly.
+	Required: true
+	Key: imageUploadQualityPercent
+	Default: 92
+	Possible values:
+		83 (83% (Stock))
+		90 (90% (Safe for 2160px / 4K))
+		92 (92% (Default))
+		95 (95% (High — 1440px–1920px))
+		100 (100% (Max — may fail above 1440px))
+	Type: File
+	
+	Title: videoResolutionPx
+	Description: Target resolution for in-app camera video recording (720–2160 px).
+	Required: true
+	Key: videoResolutionPx
+	Default: 1080
+	Possible values:
+		720 (720p (Stock))
+		1080 (1080p (Default))
+		1440 (1440p (2K))
+		2160 (2160p (4K))
+	Type: String
+	
+	Title: maxRecordingSeconds
+	Description: Maximum camera video recording length in seconds (3–60 s).
+	Required: true
+	Key: maxRecordingSeconds
+	Default: 15
+	Possible values:
+		10 (10 s (Stock Gold))
+		15 (15 s (Default))
+		30 (30 s)
+		60 (60 s)
+	Type: String
+	
+	Title: videoBitrateKbps
+	Description: 0 = Smart adaptive upload budget (default), or 600–6000 kbps custom Media3 encoder target (live customizable in Settings).
+	Required: false
+	Key: videoBitrateKbps
+	Default: 0
+	Possible values:
+		0 (Auto (Adaptive))
+		600 (600 kbps (Tiny / 60s))
+		1000 (1000 kbps (Balanced))
+		1500 (1500 kbps (Crisp))
+		2500 (2500 kbps (High))
+		4000 (4000 kbps (Ultra))
+	Type: String
+
+Index: 1071
+Name: Camera zoom quick picker bar
+Description: Adds a floating 1-tap focal-length bar (0.5× / 1× / 2× / 3× / 5×) over the camera viewfinder with smooth VisionCamera 5 hardware zoom transitions. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: quickZoomStops
+	Description: Comma-separated focal-length stops displayed on the floating quick zoom bar (2–6 stops, 0.5×–10×).
+	Required: false
+	Key: quickZoomStops
+	Default: 0.5, 1, 2, 3, 5
+	Possible values:
+		0.5, 1, 2, 3, 5 (0.5× · 1× · 2× · 3× · 5× (Default))
+		0.5, 1, 2, 3 (0.5× · 1× · 2× · 3×)
+		1, 2, 3, 5 (1× · 2× · 3× · 5× (No ultrawide))
+	Type: String
+	
+	Title: smoothZoomAnimation
+	Description: Uses VisionCamera 5 startZoomAnimation for cinematic focal-length transitions instead of abrupt jumps.
+	Required: false
+	Key: smoothZoomAnimation
+	Default: true
+	Type: String
+	
+	Title: showZoomPickerButton
+	Description: Displays a compact 'Z' button inside the viewfinder drawer to expand or collapse the quick zoom bar.
+	Required: false
+	Key: showZoomPickerButton
+	Default: true
+	Type: String
+
+Index: 1072
+Name: Keep seasonal & holiday captions
+Description: Keeps curated seasonal & holiday gradient caption cards (Tet, Valentine, Summer, Mid-Autumn, Halloween, Christmas, New Year) available year-round via Locket's dynamic overlay_items pipeline (zero hardcoded offsets). [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1073
+Name: Live camera filters (iOS & Film)
+Description: Adds 15 real-time GPU viewfinder & capture filters (iOS Vivid, CPM35, D Classic, GRD R, Fuji Classic, Kodak 90s, B&W Noir, Soft Pink, CineTeal...) switchable live from the camera drawer and Settings. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultFilter
+	Description: Initial color filter preset applied on camera preview and photos (switchable live anytime).
+	Required: false
+	Key: defaultFilter
+	Default: none
+	Possible values:
+		none (Original (Off))
+		ios_vivid (iOS Vivid)
+		fuji_classic (Fuji Classic)
+		golden_hour (Golden Hour)
+		cool_tokyo (Cool Tokyo)
+		bw_noir (B&W Noir)
+		pastel_dream (Pastel Dream)
+		kodak_90s (Kodak 90s)
+		moody_night (Moody Night)
+		peach_glow (Peach Glow)
+		cpm35 (CPM35 Film)
+		d_classic (D Classic)
+		grd_r (GRD R)
+		soft_pink (Soft Pink)
+		cine_teal (CineTeal)
+		disposable (Disposable 98)
+	Type: String
+	
+	Title: showFilterQuickButton
+	Description: Adds a 3-ring filter button inside the frosted camera drawer (tap to cycle filters, hold to reset to Original).
+	Required: false
+	Key: showFilterQuickButton
+	Default: true
+	Type: String
+	
+	Title: filterIntensityPct
+	Description: Blend strength of the active GPU filter on preview and photos (20–100%, live adjustable).
+	Required: false
+	Key: filterIntensityPct
+	Default: 100
+	Possible values:
+		25 (25% (Subtle))
+		50 (50% (Balanced))
+		75 (75% (Strong))
+		100 (100% (Full — Default))
+	Type: String
+	
+	Title: filmEffect
+	Description: Optional darkroom vignette and/or 35mm film grain applied to captured & gallery photos (live).
+	Required: false
+	Key: filmEffect
+	Default: off
+	Possible values:
+		off (Off (Default))
+		vignette (Soft darkroom vignette)
+		grain (35mm film grain)
+		analog (Full analog (Grain + Vignette))
+	Type: String
+
+Index: 1074
+Name: Live photo badges (Battery, Love Counter & Music)
+Description: Burns glassmorphic live phone Battery %, Love/Anniversary day counter (D+), and Mini Music pills directly onto captured photos with an interactive Live Badges Studio. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: showBatteryBadge
+	Description: Draws your phone's real-time battery % pill onto captured photos by default.
+	Required: false
+	Key: showBatteryBadge
+	Default: false
+	Type: String
+	
+	Title: showLoveCounterBadge
+	Description: Draws an automatic D+xxx day counter pill configured in Live Badges Studio.
+	Required: false
+	Key: showLoveCounterBadge
+	Default: false
+	Type: String
+	
+	Title: showMiniMusicBadge
+	Description: Draws a compact glass music pill synced with your Music Spoofer Studio track.
+	Required: false
+	Key: showMiniMusicBadge
+	Default: false
+	Type: String
+	
+	Title: badgeCornerPosition
+	Description: Caption-safe photo corner where dynamic badges stack cleanly.
+	Required: false
+	Key: badgeCornerPosition
+	Default: top_right
+	Possible values:
+		top_right (Top Right (Default))
+		top_left (Top Left)
+		bottom_left (Bottom Left)
+		bottom_right (Bottom Right)
+	Type: String
+
+Index: 1075
+Name: Live Now-Playing Auto-Sync (YT Music / Spotify)
+Description: Automatically reads real playing songs from YouTube Music, ReVanced YT Music, Spotify, SoundCloud & Zing MP3 via non-root MediaSession/Broadcasts and populates Locket's Now Playing decoration live (<1 ms). [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1076
+Name: Local drafts vault
+Description: Privately archives captured & graded camera shots into a bounded local drafts vault so cancelling review never loses a great photo. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: autoArchive
+	Description: Saves a bounded local draft whenever a photo is captured.
+	Required: false
+	Key: autoArchive
+	Default: true
+	Type: String
+	
+	Title: maxDrafts
+	Description: Oldest drafts are pruned automatically above this count (10..80).
+	Required: false
+	Key: maxDrafts
+	Default: 30
+	Type: String
+
+Index: 1077
+Name: Mechanical camera shutter sounds
+Description: Synthesizes realistic 44.1 kHz analog film shutter clicks (Leica M6, Nikon F3, Polaroid SX-70) with live Settings preview; honors Force-Silent Shutter & defaults OFF. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: shutterSoundProfile
+	Description: Film camera body acoustic model synthesized on capture.
+	Required: false
+	Key: shutterSoundProfile
+	Default: leica_m6
+	Possible values:
+		leica_m6 (Leica M6 (Cloth Focal-Plane))
+		nikon_f3 (Nikon F3 (Titanium SLR Slap))
+		polaroid_sx70 (Polaroid SX-70 (Snap + Motor Whirr))
+		off (Muted (Off))
+	Type: File
+	
+	Title: shutterSoundVolumePct
+	Description: Playback volume for procedural shutter acoustics (10–100%).
+	Required: false
+	Key: shutterSoundVolumePct
+	Default: 75
+	Type: String
+
+Index: 1078
+Name: Microphone toggle
+Description: Adds a live microphone mute/unmute toggle in the camera viewfinder drawer and Settings to record videos with or without sound, and auto-requests RECORD_AUDIO permission. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1079
+Name: Now Playing Music spoofer
+Description: Auto-detects live Now Playing tracks from YouTube Music, Spotify, SoundCloud, Zing MP3 & more (with HD album art & 30s audio preview) plus instant custom song spoofing in Settings Studio. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: musicSpoofProvider
+	Description: Default streaming service badge shown in spoofed Now Playing music cards.
+	Required: false
+	Key: musicSpoofProvider
+	Default: spotify
+	Possible values:
+		spotify (Spotify (Default))
+		apple_music (Apple Music)
+		youtube_music (YouTube Music)
+	Type: String
+
+Index: 1080
+Name: Night Low-Light Boost & optical pro controls
+Description: Unlocks VisionCamera 5 hardware Night Low-Light Boost (opt-in), Smooth Auto-Focus, Lens Distortion Correction, adjustable LED Torch strength (10–100%), and live AE/AF Lock in Camera Hardware Pro Studio. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: enableLowLightBoost
+	Description: Activates hardware low-light camera boost in dim environments when supported by the sensor. Off by default so Android 15–17 multi-lens HALs do not conflict with Photo-mode zoom.
+	Required: false
+	Key: enableLowLightBoost
+	Default: false
+	Type: String
+	
+	Title: enableSmoothAutoFocus
+	Description: Enables gradual continuous auto-focus transitions during preview and recording.
+	Required: false
+	Key: enableSmoothAutoFocus
+	Default: true
+	Type: String
+	
+	Title: enableDistortionCorrection
+	Description: Applies hardware lens barrel-distortion correction on wide and ultra-wide sensors.
+	Required: false
+	Key: enableDistortionCorrection
+	Default: true
+	Type: String
+	
+	Title: torchStrengthPct
+	Description: Default flashlight intensity (10–100%) on Android 13+ hardware supporting dimmable torch.
+	Required: false
+	Key: torchStrengthPct
+	Default: 100
+	Type: String
+
+Index: 1081
+Name: No-Crop gallery blur fit & Polaroid
+Description: Keeps full portrait/landscape gallery photos uncropped inside a 1:1 Gaussian-blurred background or white/black Polaroid frame instead of slicing them square. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: frameStyle
+	Description: Background frame style for uncropped gallery photos (switchable live in Settings).
+	Required: false
+	Key: frameStyle
+	Default: blur_fit
+	Possible values:
+		blur_fit (Gaussian Blur Fit (Default))
+		polaroid_white (White Polaroid Frame)
+		polaroid_black (Black Darkroom Frame)
+		polaroid_date (Polaroid + Auto Date)
+		cinema_matte (Cinema Matte Frame)
+	Type: String
+
+Index: 1082
+Name: Offline caption & music history
+Description: Maintains a bounded on-device history of recently used captions and Now Playing song tags for instant offline reuse with zero cloud upload. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1083
+Name: Optical Lens FX (0.5× Fisheye, Bokeh & Auto-HDR)
+Description: Adds pure-pixel 0.5× Fisheye barrel lens distortion, Portrait radial bokeh, Tilt-Shift miniature, Disposable lens & Backlight Auto-HDR rescue with interactive preview Studio #25. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultLensMode
+	Description: Lens shader preselected on fresh install (defaults to Off so snapshots stay stock until chosen).
+	Required: false
+	Key: defaultLensMode
+	Default: off
+	Possible values:
+		off (Off (Default))
+		fisheye (0.5× Fisheye Barrel Lens)
+		portrait_bokeh (Portrait Radial Bokeh)
+		tilt_shift (Tilt-Shift Miniature)
+		disposable_lens (Disposable Plastic Lens)
+		backlight_hdr (Auto-HDR Backlight Rescue)
+	Type: String
+
+Index: 1084
+Name: Interactive Poll, Streak & Zodiac captions
+Description: Unlocks Locket's hidden native 2-emoji interactive Poll creator, Live Flame Streak pill, and Zodiac Star Sign caption cards inside the camera overlay drawer. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: includePollCaption
+	Description: Adds Locket's native 2-emoji interactive voting Poll creator to the caption overlay drawer.
+	Required: false
+	Key: includePollCaption
+	Default: true
+	Type: String
+	
+	Title: includeStreakCaption
+	Description: Adds Locket's native live flame streak badge to the caption overlay drawer.
+	Required: false
+	Key: includeStreakCaption
+	Default: true
+	Type: String
+	
+	Title: includeStarSignCaption
+	Description: Adds Locket's seasonal Zodiac star-sign overlay card to the caption overlay drawer.
+	Required: false
+	Key: includeStarSignCaption
+	Default: true
+	Type: String
+
+Index: 1085
+Name: Prevent double shutter firing
+Description: Prevents duplicate full-photo shutter fallback on snapshot errors unless the camera preview truly had no frame ready. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1086
+Name: Pro-Mist glow, Leica frames & Photobooth studio
+Description: Adds optical Pro-Mist highlight bloom (1/8, 1/4, 1/2), Leica archival & 35mm Kodak film frames, and an interactive 2x2 / 4-Strip Photobooth collage studio. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: proMistBloom
+	Description: Initial highlight halation bloom strength (live configurable in Settings).
+	Required: false
+	Key: proMistBloom
+	Default: off
+	Possible values:
+		off (Off (Default))
+		mist_1_8 (Pro-Mist 1/8 (Subtle Glow))
+		mist_1_4 (Pro-Mist 1/4 (Dreamy))
+		mist_1_2 (Pro-Mist 1/2 (Cinema Halation))
+	Type: String
+	
+	Title: archivalCameraFrame
+	Description: Initial Leica or 35mm film border applied to captured/uploaded photos (live configurable).
+	Required: false
+	Key: archivalCameraFrame
+	Default: off
+	Possible values:
+		off (Off (Default))
+		leica_white (Leica White Archival)
+		leica_black (Leica Darkroom Black)
+		film_35mm (35mm Kodak Film Strip)
+	Type: String
+
+Index: 1087
+Name: Live viewfinder Pro Color Tone & LUT preview
+Description: Adds Studio #23 for live Temperature, Contrast, Saturation & Matte Film Fade grading on the camera viewfinder (Vulkan-safe), captured photos & videos, plus live 3D LUT viewfinder preview. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1088
+Name: Quick caption templates & snippets studio
+Description: Adds a curated bilingual caption templates, aesthetic kaomojis, and custom saved snippets studio with 1-tap clipboard copy inside Locket settings. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1089
+Name: Retro film date stamp
+Description: Imprints a glowing 90s film-camera date stamp ('26 12 06) in the bottom-right corner of captured and uploaded Moment photos with 4 styles. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: dateStampStyle
+	Description: Initial format for the film date imprint (can be changed live in Settings).
+	Required: false
+	Key: dateStampStyle
+	Default: film_yy_mm_dd
+	Possible values:
+		film_yy_mm_dd (Retro '26 12 06 (Default))
+		film_dd_mm_yy (Film 06.12.26)
+		film_datetime (Full '26 12 06  20:30)
+		minimal_white (Minimal White 2026.12.06)
+	Type: String
+	
+	Title: dateStampPosition
+	Description: Corner position for the retro date imprint (can be changed live in Settings).
+	Required: false
+	Key: dateStampPosition
+	Default: bottom_right
+	Possible values:
+		bottom_right (Bottom-right (Default))
+		bottom_left (Bottom-left)
+		top_right (Top-right)
+		top_left (Top-left)
+	Type: String
+	
+	Title: dateStampColor
+	Description: Quartz LED glow color for the date stamp (can be changed live in Settings).
+	Required: false
+	Key: dateStampColor
+	Default: amber
+	Possible values:
+		amber (Classic Amber Orange (Default))
+		gold (Golden Yellow)
+		white (Crisp White)
+		red (Vintage Red)
+		cyan (Neon Cyan)
+	Type: String
+
+Index: 1090
+Name: Selfie screen-flash boost
+Description: Boosts display brightness to 100% before front-camera capture (with configurable warm-up delay and guaranteed restore) and lets you customize the softbox flash color tone. [Toggle in Settings: Live (peak brightness) / Restart (tone & delay)]
+Enabled: true
+Options:
+	Title: defaultTone
+	Description: Studio RGB fill-light tint applied to Locket's front-camera screen flash (12 presets + custom #HEX).
+	Required: true
+	Key: defaultTone
+	Default: white
+	Possible values:
+		white (Pure white (#FFFFFF))
+		warm (Warm softbox (#FFF3DC))
+		rose (Rose tint (#FFE6EE))
+		gold (Golden hour (#FFE0B2))
+		peach_glow (Peach glow (#FFD4C4))
+		lavender (Lavender haze (#E8D6FF))
+		cyber_cyan (Cyber cyan (#C4F7FF))
+		neon_pink (Neon pink (#FFB8DE))
+		sunset_coral (Sunset coral (#FFCAB8))
+		mint_studio (Mint studio (#C8FFE8))
+		ice_blue (Ice blue (#D4ECFF))
+		crimson_noir (Crimson noir (#FF9CAE))
+		custom (Custom #HEX (RGB Studio))
+	Type: String
+	
+	Title: flashBrightnessPct
+	Description: Target window brightness when front-camera screen flash fires (60–100%).
+	Required: false
+	Key: flashBrightnessPct
+	Default: 100
+	Possible values:
+		60 (60% (Gentle night fill))
+		80 (80% (Balanced))
+		90 (90% (Bright))
+		100 (100% (Max peak — Default))
+	Type: String
+	
+	Title: peakBrightness
+	Description: Temporarily sets window screenBrightness to 1.0 before front-camera faux flash and restores immediately afterward.
+	Required: false
+	Key: peakBrightness
+	Default: true
+	Type: String
+	
+	Title: settleDelayMs
+	Description: Wait time after screen lights up before snapping so OLED brightness and front-camera exposure settle (200–1000 ms).
+	Required: false
+	Key: settleDelayMs
+	Default: 500
+	Possible values:
+		200 (200 ms (Stock — fastest))
+		350 (350 ms (Fast))
+		500 (500 ms (Default — balanced))
+		700 (700 ms (Slow OLED / low-light))
+	Type: String
+
+Index: 1091
+Name: Smooth camera UI render
+Description: Moves CameraConfig capture overrides off the synchronous React Native JS render thread to reduce camera UI jank. [Patch-time only]
+Enabled: true
+
+Index: 1092
+Name: Interactive Sticker & Transparent PNG Editor
+Description: Upgrades Photo Editor with 12 Film/VN stickers plus SAF transparent PNG cutout import supporting drag, 2-finger pinch scale, and rotation before saving to DCIM/Locket. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1093
+Name: Instagram & TikTok Story Card Studio
+Description: Adds an interactive 9:16 (1080×1920) Story Card Studio to export or share watermark-free Locket moments across 5 themes (Frosted Glass, AMOLED Midnight, Polaroid Story, Leica Editorial, Neon Accent). [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultStoryTheme
+	Description: Initial aesthetic theme selected when opening the 9:16 Story Card Studio.
+	Required: false
+	Key: defaultStoryTheme
+	Default: frosted_glass
+	Possible values:
+		frosted_glass (Frosted Glass (Default))
+		amoled_midnight (AMOLED Midnight)
+		polaroid_story (Polaroid Story)
+		leica_editorial (Leica Editorial)
+		neon_accent (Neon Accent)
+	Type: String
+
+Index: 1094
+Name: Text-Only Aesthetic Locket Status Studio
+Description: Compose square 1080×1080 text-only mood & quote Lockets across 8 themes without covering your camera, save to DCIM/Locket, or stage directly onto your next snap. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultTheme
+	Description: Visual theme preselected when opening Text-Only Locket Status Studio.
+	Required: false
+	Key: defaultTheme
+	Default: midnight_gold
+	Possible values:
+		midnight_gold (Midnight Gold (Default))
+		ios_note (iOS Paper Note)
+		aurora (Aurora Gradient)
+		frosted_obsidian (Frosted Obsidian)
+		sunset_peach (Sunset Peach)
+		matcha_cream (Matcha Cream)
+		cyber_neon (Cyber Neon)
+		minimal_snow (Minimal Snow)
+	Type: String
+
+Index: 1095
+Name: Unlimited captions
+Description: Raises Moment caption line/character caps and displays full multi-line captions in History without 4-line truncation. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: maxLines
+	Description: Maximum visible lines for multi-line Moment captions (4–30).
+	Required: true
+	Key: maxLines
+	Default: 12
+	Possible values:
+		4 (4 lines (Stock))
+		8 (8 lines)
+		12 (12 lines (Default))
+		20 (20 lines)
+	Type: String
+	
+	Title: maxMultilineChars
+	Description: Maximum character count for multi-line Moment captions (200–5000).
+	Required: true
+	Key: maxMultilineChars
+	Default: 1000
+	Possible values:
+		200 (200 chars (Stock))
+		500 (500 chars)
+		1000 (1000 chars (Default))
+		2500 (2500 chars)
+	Type: String
+	
+	Title: maxSingleLineChars
+	Description: Maximum character count for single-line overlay captions (36–1000).
+	Required: true
+	Key: maxSingleLineChars
+	Default: 240
+	Possible values:
+		36 (36 chars (Stock))
+		120 (120 chars)
+		240 (240 chars (Default))
+		500 (500 chars)
+	Type: String
+	
+	Title: uncapHistoryLines
+	Description: Uncaps the 4-line ellipsis truncation on History moment cards so long captions render in full.
+	Required: false
+	Key: uncapHistoryLines
+	Default: true
+	Type: String
+
+Index: 1096
+Name: Unlock all caption overlays
+Description: Unlocks Music, Weather, Location, Review, Streak, and all time-locked decorative camera overlays 24/7. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1097
+Name: Unlock QR code & scanner
+Description: Enables Locket's hidden 3D gyroscope QR profile card and in-app camera QR friend scanner. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1098
+Name: Unmirror front camera
+Description: Horizontally flips front-camera selfies so preview and uploaded photos match what you see. [Toggle in Settings: Restart (defaults OFF)]
+Enabled: true
+
+Index: 1099
+Name: Video Voice FX & Custom MP3/M4A BGM Mixer
+Description: Modulate recorded & uploaded video voice pitch (Chipmunk, Deep Bass, Helium, Nightcore) via Media3 and mux local MP3/M4A background music into MP4 exports in Studio #27. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultVoiceFx
+	Description: Voice pitch preset applied on fresh install (defaults to Off).
+	Required: false
+	Key: defaultVoiceFx
+	Default: off
+	Possible values:
+		off (Off — Natural Voice (Default))
+		chipmunk (Chipmunk (1.45× Pitch))
+		deep_bass (Deep Bass (0.70× Pitch))
+		helium (Helium (1.72× Pitch))
+		nightcore (Nightcore (1.24× Pitch))
+	Type: String
+
+Index: 1100
+Name: Video GPU filters, date stamp & no-crop
+Description: Applies your active GPU film color filters, Retro Date Stamp, or No-Crop letterbox fit directly onto recorded and uploaded videos inside Media3 OpenGL. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: syncVideoFilter
+	Description: Applies your active GPU film filter to recorded and uploaded videos (live toggleable in Settings).
+	Required: false
+	Key: syncVideoFilter
+	Default: true
+	Type: String
+	
+	Title: syncVideoDateStamp
+	Description: Overlays your Retro Film Date Stamp onto video frames when Retro Date Stamp is ON (live toggleable).
+	Required: false
+	Key: syncVideoDateStamp
+	Default: true
+	Type: String
+	
+	Title: videoNoCropFit
+	Description: Fits portrait/landscape uploaded videos uncropped inside 1:1 square instead of center-cropping.
+	Required: false
+	Key: videoNoCropFit
+	Default: false
+	Type: String
+
+Index: 1101
+Name: Lossless square video passthrough
+Description: Skips Media3 video re-encoding and stream-copies directly when a video already matches target square dimensions and upload size limit. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1102
+Name: Video autoplay & data saver
+Description: Controls video moment autoplay (Always, Wi-Fi / unmetered only, or Tap to play), gates cellular video prefetching until tapped, and optionally starts videos muted with tap-to-unmute. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: autoplayMode
+	Description: When video moments download and play automatically.
+	Required: true
+	Key: autoplayMode
+	Default: always
+	Possible values:
+		always (Always autoplay (Stock))
+		wifi_only (Wi-Fi / unmetered only)
+		off (Tap to play (Off))
+	Type: String
+	
+	Title: startMuted
+	Description: Mute video moments initially until you tap the video to toggle audio.
+	Required: false
+	Key: startMuted
+	Default: false
+	Type: String
+
+Index: 1103
+Name: Video Speed (Slow-Mo / 2×) & Mute Export
+Description: Change recorded & gallery video speed (0.5× Cinematic Slow-Mo to 2.0× Time-Lapse) or strip video audio cleanly via Media3 Transformer. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultVideoSpeed
+	Description: Playback speed baked into recorded and uploaded videos via Media3.
+	Required: false
+	Key: defaultVideoSpeed
+	Default: 1.0
+	Possible values:
+		0.5 (0.5× (Cinematic Slow-Mo))
+		0.75 (0.75× (Soft Slow-Mo))
+		1.0 (1.0× (Normal — Default))
+		1.5 (1.5× (Fast Motion))
+		2.0 (2.0× (Time-Lapse))
+	Type: String
+	
+	Title: muteExportAudio
+	Description: Cleanly remove microphone/source audio track when uploading video moments.
+	Required: false
+	Key: muteExportAudio
+	Default: false
+	Type: String
+
+Index: 1104
+Name: Upload videos from camera roll
+Description: Allows selecting and uploading videos from the device gallery alongside photos. [Patch-time only; requires Unlock Gold]
+Enabled: true
+Options:
+	Title: maxVideoSizeMiB
+	Description: Pre-transcode file-size limit for videos picked from the gallery (16–2047 MiB).
+	Required: true
+	Key: maxVideoSizeMiB
+	Default: 512
+	Possible values:
+		100 (100 MiB (Stock))
+		256 (256 MiB)
+		512 (512 MiB (Default))
+		1024 (1024 MiB (1 GiB))
+	Type: String
+
+Index: 1105
+Name: Vietnamese viral caption pack
+Description: Adds 12 Vietnamese Gen Z gradient caption cards (🇻🇳 Trend VN) and optional custom gradient caption cards to Locket's caption picker alongside Extra caption presets. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: customPresets
+	Description: Semicolon-separated custom cards using 'emoji|Text|#fromHex|#toHex' (e.g. '🚀|Bay cao|#0F2027|#2C5364;🧋|Trà đào'). Leave blank for default Trend VN pack.
+	Required: false
+	Key: customPresets
+	Default: 
+	Type: String
+
+Index: 1106
+Name: Virtual horizon level & live sensor HUD
+Description: Draws a zero-permission Leica/iOS tilt horizon spirit level (snaps Gold at 0°/90°), optional live ISO/shutter/aperture HUD strip, and optional VisionCamera 5 native debug overlay unlock. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: showHorizonLevel
+	Description: Draws a minimal center tilt line over the viewfinder that snaps Gold when flat (never appears in saved photos).
+	Required: false
+	Key: showHorizonLevel
+	Default: true
+	Type: String
+	
+	Title: horizonHapticTick
+	Description: Fires a crisp micro-vibration when the camera snaps within 1.6° of a perfectly flat horizon.
+	Required: false
+	Key: horizonHapticTick
+	Default: true
+	Type: String
+	
+	Title: showSensorTelemetryStrip
+	Description: Displays real-time ISO, shutter speed, lens f/aperture, and focal length along the top of the viewfinder.
+	Required: false
+	Key: showSensorTelemetryStrip
+	Default: false
+	Type: String
+	
+	Title: enableNativeCameraDebugOverlay
+	Description: Enables Locket's hidden full CameraDeviceDebugOverlay HUD (requires app restart when toggled).
+	Required: false
+	Key: enableNativeCameraDebugOverlay
+	Default: false
+	Type: String
+
+Index: 1107
+Name: Volume zoom & self-timer
+Description: Repurposes volume keys on the camera screen to step zoom stops or zoom smoothly ±0.5x (or restore stock shutter / system volume), and adds a live customizable 1–60 s photo & video self-timer with viewfinder countdown HUD. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: volumeKeyAction
+	Description: Controls what Volume Up / Down do on the live camera screen (live customizable in settings).
+	Required: false
+	Key: volumeKeyAction
+	Default: zoom_stops
+	Possible values:
+		zoom_stops (Zoom stops (custom))
+		zoom_smooth (Smooth zoom (±0.5x))
+		shutter (Stock shutter)
+		system (System volume)
+	Type: String
+	
+	Title: selfTimerSec
+	Description: Initial photo & video countdown duration in seconds (0 = Off, or 1–60 s; live customizable in settings).
+	Required: false
+	Key: selfTimerSec
+	Default: 0
+	Possible values:
+		0 (Off (0 s))
+		2 (2 seconds)
+		3 (3 seconds)
+		5 (5 seconds)
+		10 (10 seconds)
+		15 (15 seconds)
+	Type: String
+	
+	Title: showTimerQuickToggle
+	Description: Displays a compact self-timer button inside the collapsible viewfinder drawer (tap to cycle presets & custom timer, hold to reset).
+	Required: false
+	Key: showTimerQuickToggle
+	Default: true
+	Type: String
+
+Index: 1108
+Name: Weather & location overlay spoofer
+Description: Spoof custom temperature, weather condition icons, day/night state, and custom city names inside Locket's live Weather & Location overlays. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: spoofWeatherEnabled
+	Description: Initial state of Weather overlay spoofing when feature is toggled ON.
+	Required: false
+	Key: spoofWeatherEnabled
+	Default: false
+	Type: String
+	
+	Title: spoofWeatherTempC
+	Description: Initial Celsius temperature (-30..50) shown on spoofed Weather stickers.
+	Required: false
+	Key: spoofWeatherTempC
+	Default: 22
+	Type: String
+	
+	Title: spoofWeatherCondition
+	Description: Initial WeatherKit icon code shown on spoofed Weather stickers.
+	Required: false
+	Key: spoofWeatherCondition
+	Default: Clear
+	Possible values:
+		Clear (Clear Sky)
+		PartlyCloudy (Partly Cloudy)
+		Cloudy (Cloudy)
+		Rain (Rain)
+		HeavyRain (Heavy Rain)
+		Thunderstorms (Thunderstorms)
+		Snow (Snow)
+		HeavySnow (Heavy Snow)
+		Foggy (Foggy)
+	Type: String
+	
+	Title: spoofWeatherDaylight
+	Description: ON shows daytime sun icons; OFF shows nighttime moon icons.
+	Required: false
+	Key: spoofWeatherDaylight
+	Default: true
+	Type: String
+	
+	Title: spoofLocationEnabled
+	Description: Initial state of custom Location search spoofing when feature is toggled ON.
+	Required: false
+	Key: spoofLocationEnabled
+	Default: false
+	Type: String
+
+Index: 1109
+Name: 12-Zodiac Star Sign spoofer
+Description: Lets you switch Locket's native Star Sign caption card to any of the 12 Zodiac signs all year round (instead of being locked to the current calendar month). [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: zodiacOverrideSign
+	Description: Choose any of the 12 Zodiac signs (or Auto for today's date).
+	Required: false
+	Key: zodiacOverrideSign
+	Default: auto
+	Possible values:
+		auto (Auto (Current Season))
+		aries (Aries ♈)
+		taurus (Taurus ♉)
+		gemini (Gemini ♊)
+		cancer (Cancer ♋)
+		leo (Leo ♌)
+		virgo (Virgo ♍)
+		libra (Libra ♎)
+		scorpio (Scorpio ♏)
+		sagittarius (Sagittarius ♐)
+		capricorn (Capricorn ♑)
+		aquarius (Aquarius ♒)
+		pisces (Pisces ♓)
+	Type: String
+
+Index: 1110
+Name: Extended zoom tap stops
+Description: Customize the camera zoom pill stop cycle (e.g. 0.5x / 1x / 3x or 0.5x / 1x / 2x / 3x) with live presets & custom lists, safely clamped to each lens's hardware range. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: zoomStops
+	Description: Comma- or space-separated list of 2-8 zoom multipliers between 0.5x and 10x (also customizable in Locket Patches settings).
+	Required: false
+	Key: zoomStops
+	Default: 0.5, 1, 2, 3
+	Possible values:
+		0.5, 1, 2 (0.5x · 1x · 2x)
+		0.5, 1, 3 (0.5x · 1x · 3x)
+		0.5, 1, 2, 3 (0.5x · 1x · 2x · 3x (Default))
+		0.5, 1, 2, 3, 5 (0.5x · 1x · 2x · 3x · 5x)
+		1, 2, 3 (1x · 2x · 3x (No ultrawide))
+	Type: String
+
+Index: 1111
+Name: Celebrity Star badge (self)
+Description: Displays Locket's verified Celebrity star badge next to your own moments in History (strictly local & self-only; defaults OFF in Settings). [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1112
+Name: Custom Gold theme & accent color
+Description: Replaces Locket's Gold theme accent color (patch-time) and unlocks a live 8-color Accent Palette Studio for VIP Widget Glow & native studios. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: goldColor
+	Description: Palette color from Locket's built-in theme table applied to the Gold theme and default Studio accent.
+	Required: false
+	Key: goldColor
+	Default: #FFD871
+	Possible values:
+		#FFD871 (Locket Gold (#FFD871))
+		#FF2D65 (Hot Pink (#FF2D65))
+		#19F1FF (Cyber Cyan (#19F1FF))
+		#88FF6A (Neon Lime (#88FF6A))
+		#EAAAFF (Royal Lavender (#EAAAFF))
+		#FFB800 (Pure Amber (#FFB800))
+		#FFFFFF (Pearl White (#FFFFFF))
+		#000000 (Obsidian Black (#000000))
+	Type: String
+
+Index: 1113
+Name: Locket Gold ring & badge
+Description: Shows the client-side Locket Gold avatar ring and self-only Gold heart badge locally. [Toggle in Settings: Restart (badge defaults OFF)]
+Enabled: true
+
+Index: 1114
+Name: Unlock Gold
+Description: Unlocks client-side Locket Gold features and preserves custom Gold app icons, widget frames, and camera themes across launches. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1115
+Name: Custom quick reactions
+Description: Replaces the Moment quick-reaction bar with your own custom emojis. [Toggle in Settings: Restart (defaults OFF)]
+Enabled: true
+Options:
+	Title: emojis
+	Description: Space- or comma-separated list of 1–9 emojis displayed on the Moment reaction bar.
+	Required: true
+	Key: emojis
+	Default: ❤️ 🔥 😂 😭 💀
+	Possible values:
+		❤️ 🔥 😂 😭 💀 (Classic (❤️ 🔥 😂 😭 💀))
+		❤️ 🥰 ✨ 🔥 😂 (Warm (❤️ 🥰 ✨ 🔥 😂))
+		🔥 💀 😭 💯 🫶 (Hype (🔥 💀 😭 💯 🫶))
+	Type: String
+	
+	Title: pinOrder
+	Description: Keep your custom emojis in exact order instead of reordering by usage frequency.
+	Required: false
+	Key: pinOrder
+	Default: true
+	Type: String
+
+Index: 1116
+Name: Exact timestamps
+Description: Replaces fuzzy relative dates (2h, 3d, just now) with compact exact clock times & dates across History, Catch Up, and chat. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: use24Hour
+	Description: Format exact timestamps using 24-hour time (14:32) instead of 12-hour AM/PM (can be changed in Locket Patches settings).
+	Required: false
+	Key: use24Hour
+	Default: false
+	Type: String
+	
+	Title: alwaysShowInChat
+	Description: Show a timestamp on every direct-message bubble instead of hiding timestamps between closely spaced messages.
+	Required: false
+	Key: alwaysShowInChat
+	Default: false
+	Type: String
+
+Index: 1117
+Name: Fix reactions in History
+Description: Includes from_memory: true in History reaction requests so reactions register on the server. [Patch-time only]
+Enabled: true
+
+Index: 1118
+Name: Hide History friend suggestions
+Description: Removes injected friend-suggestion cards from the History feed and dismisses nagging QR & username discovery tooltips. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1119
+Name: Deep History cache, Birthday & client friend cap
+Description: Expands offline History journal cache up to 60 months, unlocks Birthday frame/menu config, and raises client max_friends_count display cap. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: journalCachedMonths
+	Description: Months of History journal calendar kept cached locally (12–60 months).
+	Required: false
+	Key: journalCachedMonths
+	Default: 36
+	Type: String
+	
+	Title: clientMaxFriendsCap
+	Description: Client-side max_friends_count display ceiling (20–100; server limits still apply).
+	Required: false
+	Key: clientMaxFriendsCap
+	Default: 50
+	Type: String
+
+Index: 1120
+Name: iOS-smooth History & archive boost
+Description: Unlocks 5,000-moment local archive (90d cache), 3x faster History pagination, 7-day friend profile cache, 24x parallel CDN downloads (OkHttp), 768 MiB Glide disk cache, and silences App Check stalls for buttery iOS-like scrolling with 100+ friends. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1121
+Name: Keep reaction animations
+Description: Keeps the emoji rain visible after sending or receiving a reaction even when Android system animations are turned off (e.g. Remove animations). [Patch-time only]
+Enabled: true
+
+Index: 1122
+Name: Monthly Rewind 24/7
+Description: Unlocks Locket's Monthly Rewind video recap generator and Journal banner every day of the month instead of only during the brief end-of-month window. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1123
+Name: Unlock Catch Up deck
+Description: Enables Locket's hidden swipeable Catch Up card stack on widget taps and exposes the Catch-Up Preview row in Settings. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: alwaysOpenFromWidget
+	Description: Opens the Catch Up swipe deck on every home-screen widget tap, even when there are no new unread friend moments.
+	Required: false
+	Key: alwaysOpenFromWidget
+	Default: false
+	Type: String
+
+Index: 1124
+Name: Ghost Friends detector & activity radar
+Description: 100% offline Friend Activity Radar identifying dormant Ghost friends (configurable 7–180 day threshold), Top Active posters & Night Owls, with 1080×1080 PNG summary card export. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: ghostInactiveDays
+	Description: Minimum days without a Moment before classifying a friend as a Ghost (7–180 days).
+	Required: false
+	Key: ghostInactiveDays
+	Default: 30
+	Type: String
+
+Index: 1125
+Name: Keep screen awake
+Description: Prevents the screen from dimming or sleeping while Locket is open (ideal for framing shots, self-timers, or reading History). [Toggle in Settings: Live, default OFF]
+Enabled: true
+
+Index: 1126
+Name: Locket Wrapped & activity analytics
+Description: Adds an offline Locket Wrapped dashboard inside Settings (Top 10 Friends leaderboard, longest streak, photo/video ratio, peak hour) with 1-tap 1080x1080 Wrapped card export. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1127
+Name: Memories calendar, Favorites & Streak Guard
+Description: Adds a monthly photo heatmap calendar, offline pinned Favorites album (immune to remote deletes) and local evening Streak Guard reminders. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: streakGuardEnabled
+	Description: Sends a local evening notification if no Locket has been posted today.
+	Required: false
+	Key: streakGuardEnabled
+	Default: false
+	Type: String
+	
+	Title: streakGuardHour
+	Description: Evening hour (18..23) to check and notify if today's streak is still open.
+	Required: false
+	Key: streakGuardHour
+	Default: 22
+	Type: String
+
+Index: 1128
+Name: Native UI Polish & Hidden UX Flags
+Description: Enables smooth Catch Up skeleton dismissal, smart username suggestions, native festive Year of the Horse icon & suppresses repetitive QR discovery tooltips with independent Settings toggles. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: hideQrTooltips
+	Description: Suppresses repetitive QR code onboarding tooltip popups on Home and Profile.
+	Required: false
+	Key: hideQrTooltips
+	Default: true
+	Type: String
+	
+	Title: usernameSuggestions
+	Description: Enables Locket's native smart @username suggestions UI.
+	Required: false
+	Key: usernameSuggestions
+	Default: true
+	Type: String
+	
+	Title: festiveHorseIcon
+	Description: Enables the native Lunar New Year Horse icon flag in Locket's icon picker.
+	Required: false
+	Key: festiveHorseIcon
+	Default: true
+	Type: File
+
+Index: 1129
+Name: Remote Config explorer
+Description: Adds an in-app Firebase Remote Config browser & typed override editor inside Locket Patches Settings (live for native getters, restart for JS). [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1130
+Name: Scheduled Locket Queue & 1-Tap Reminders
+Description: Schedule photos & captions for exact times (00:00, 23:00, or daily streak guard) with BigPicture notifications that auto-copy captions and stage the photo in 1 tap (Studio #28). [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1131
+Name: Streak & nudge silencer
+Description: Unlocks Locket's built-in Notifications settings sheet, silences daily streak reminders and weekly Rollcall prompts live without muting friends' posts, and optionally hides streak UI counters. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: silenceDailyReminders
+	Description: Cancels and drops local daily streak reminder notifications live.
+	Required: false
+	Key: silenceDailyReminders
+	Default: true
+	Type: String
+	
+	Title: silenceRollcallPrompts
+	Description: Drops weekly Rollcall prompt nudges live while preserving friends' Rollcall posts, comments, and reactions.
+	Required: false
+	Key: silenceRollcallPrompts
+	Default: true
+	Type: String
+	
+	Title: hideStreakCountersUi
+	Description: Hides streak flame counters on the calendar and stats footer (requires app restart).
+	Required: false
+	Key: hideStreakCountersUi
+	Default: false
+	Type: String
+
+Index: 1132
+Name: Upload size debug
+Description: Shows the exact photo/video file size as a toast and log entry right before Firebase Storage upload. [Toggle in Settings: Live, opt-in]
+Enabled: false
+
+Index: 1133
+Name: Bypass SSL pinning
+Description: Trusts user-installed CA certificates and disables OkHttp certificate pinning and hostname checks for HTTPS proxy inspection. [Patch-time opt-in]
+Enabled: false
+
+Index: 1134
+Name: Always show email sign-in
+Description: Keeps email sign-in and sign-up visible even when Remote Config switches login to phone-only. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1135
+Name: Spoof Firebase signing certificate
+Description: Spoofs Locket's original release certificate SHA-1 for Firebase Installations, Remote Config, App Check, and Auth requests after re-signing. [Patch-time base dependency]
+Enabled: true
+Options:
+	Title: originalCertSha1
+	Description: 40-character uppercase SHA-1 of Locket's original signing certificate sent in X-Android-Cert.
+	Required: true
+	Key: originalCertSha1
+	Default: 187A27D3D7364A044307F56E66230F973DCCD5B7
+	Type: String
+
+Index: 1136
+Name: Account export & copy link
+Description: Unlocks Account Data Export in Privacy settings and 1-tap Copy Profile Link in the Invite sheet. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1137
+Name: Anti-unsend (keep retracted messages)
+Description: Keeps DM and Group Chat messages visible when the other person unsends them, with persistent 1-on-1 DM storage across restarts, configurable auto-delete interval, and optional [unsent] badge. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: dmPersistenceMode
+	Description: Full vault caches incoming friend DMs to catch offline unsends across restarts; Live unsends saves caught unsends to disk; Session only stays in memory.
+	Required: false
+	Key: dmPersistenceMode
+	Default: vault
+	Possible values:
+		vault (Full vault (offline + restart))
+		live_unsent (Live unsends (keep on restart))
+		memory (Session only (RAM))
+	Type: String
+	
+	Title: autoDeleteHours
+	Description: Automatically expire saved 1-on-1 & Group unsent messages after N hours (0 = Never, up to 8760 hours).
+	Required: false
+	Key: autoDeleteHours
+	Default: 168
+	Possible values:
+		0 (Never (keep forever))
+		1 (1 hour)
+		24 (24 hours)
+		72 (3 days)
+		168 (7 days (Default))
+		720 (30 days)
+	Type: String
+	
+	Title: showUnsentBadge
+	Description: Prepends an [unsent] prefix to text messages the other person retracted.
+	Required: false
+	Key: showUnsentBadge
+	Default: true
+	Type: String
+
+Index: 1138
+Name: App & chat biometric lock
+Description: Locks Locket launch/resume and/or Chat behind fingerprint, face, or device PIN with a recents privacy shield. Starts OFF in Settings until you enable it. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultScope
+	Description: Initial lock scope once App & chat biometric lock is turned on in Locket Patches settings.
+	Required: true
+	Key: defaultScope
+	Default: both
+	Possible values:
+		both (App & Chat (Default))
+		app (App only)
+		chat (Chat only)
+	Type: String
+	
+	Title: defaultTimeoutSec
+	Description: Grace period before requiring authentication again (0–3600 s).
+	Required: false
+	Key: defaultTimeoutSec
+	Default: 60
+	Possible values:
+		0 (Immediately (0 s))
+		30 (30 seconds)
+		60 (1 minute (Default))
+		300 (5 minutes (300 s))
+		900 (15 minutes (900 s))
+	Type: String
+
+Index: 1139
+Name: Bypass remaining reCAPTCHA gates
+Description: Disables broken Android reCAPTCHA checks on friending, group joins, username edits, data export, and signup that otherwise fail signature attestation on patched APKs. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1140
+Name: Chat conversation export
+Description: Exports 1-on-1 DM threads (merging loaded messages and kept unsent vault entries) and full Group Chat histories to formatted .txt or structured .json files. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: defaultFormat
+	Description: Output file format when exporting DM and Group Chat threads.
+	Required: true
+	Key: defaultFormat
+	Default: txt
+	Possible values:
+		txt (Formatted text (.txt))
+		json (Structured JSON (.json))
+	Type: String
+
+Index: 1141
+Name: Chat ghost mode
+Description: Suppresses read receipts in 1-on-1 DMs and Group Chats (while clearing local badges) and adds a manual mark-as-read eye icon in chat headers. [Toggle in Settings: Restart (defaults OFF)]
+Enabled: true
+
+Index: 1142
+Name: Disable tracking and analytics
+Description: Disables AppsFlyer, Amplitude, Sentry crash/tracing, Firebase Analytics/Performance/Crashlytics/Sessions, and native telemetry. [Toggle in Settings: Live (native dispatchers & Promise hooks; manifest flags stay disabled)]
+Enabled: true
+
+Index: 1143
+Name: Per-friend notification mute
+Description: Silences push notifications (moments, Group Chats, reactions, and Rollcalls) from chosen friends live while optionally still delivering their 1-on-1 direct messages. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: allowDirectMessages
+	Description: Still deliver 1-on-1 DM notifications from muted friends while silencing their moments, Group Chats, and Rollcalls.
+	Required: false
+	Key: allowDirectMessages
+	Default: false
+	Type: String
+
+Index: 1144
+Name: Ghost mode
+Description: Prevents Locket from marking viewed History moments as seen and adds a manual mark-as-viewed eye icon on friend moments. [Toggle in Settings: Restart (defaults OFF)]
+Enabled: true
+
+Index: 1145
+Name: Keep deleted Lockets
+Description: Prevents History from removing cached Moments when senders delete them (Anti-Delete Moments). [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1146
+Name: Local friend feed mute
+Description: Hides chosen friends' moments from your History feed and Catch Up deck locally without unadding or notifying them, while keeping recipient pickers intact. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1147
+Name: Offline Moment Search & Biometric Secret Vault
+Description: Adds Studio #29 for offline search across cached Locket history by caption, friend & Photo/Video filter, plus a private .nomedia Secret Photo Vault locked behind biometric/PIN authentication. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1148
+Name: Notification privacy shield
+Description: Masks sender names, DM text, captions, and preview thumbnails on incoming push notifications (Lockscreen-only or Always Stealth mode) while keeping notification taps working. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: privacyMode
+	Description: Hide previews only on the lockscreen or always mask notifications even when unlocked (live customizable).
+	Required: false
+	Key: privacyMode
+	Default: lockscreen
+	Possible values:
+		lockscreen (Lockscreen only (Default))
+		always (Always hide preview (Stealth))
+	Type: String
+	
+	Title: placeholderText
+	Description: Neutral text displayed in place of sender names and message content (live customizable).
+	Required: false
+	Key: placeholderText
+	Default: generic
+	Possible values:
+		generic (New Locket activity (Default))
+		minimal (New notification)
+		dots (• • •)
+	Type: String
+
+Index: 1149
+Name: Panic privacy blur & shake-to-lock shield
+Description: Double-shake while Locket is open (0% background drain) to throw an instant FLAG_SECURE Obsidian Lock or interactive Decoy Calculator curtain over photos & chats; defaults OFF. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: panicShieldStyle
+	Description: Visual disguise displayed when Panic Privacy Shield activates.
+	Required: false
+	Key: panicShieldStyle
+	Default: frosted_black
+	Possible values:
+		frosted_black (Obsidian Frosted Lock (Default))
+		decoy_calculator (Decoy Calculator (Hold '=' to unlock))
+		minimal_lock (Minimalist Dark Lock)
+	Type: String
+	
+	Title: panicShakeTrigger
+	Description: Listens to the accelerometer only while Locket is open to trigger on a double-shake.
+	Required: false
+	Key: panicShakeTrigger
+	Default: true
+	Type: String
+	
+	Title: panicRequireBiometric
+	Description: Prompts fingerprint, face unlock, or device PIN before dismissing the Panic Shield.
+	Required: false
+	Key: panicRequireBiometric
+	Default: false
+	Type: String
+
+Index: 1150
+Name: Privacy EXIF & GPS scrubber
+Description: Losslessly strips GPS location coordinates, serial numbers & private EXIF comments from JPEG uploads before sending while keeping orientation. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: stripCameraModel
+	Description: Removes camera brand, phone model & software EXIF tags in addition to always scrubbing GPS coordinates.
+	Required: false
+	Key: stripCameraModel
+	Default: false
+	Type: String
+
+Index: 1151
+Name: Hide Locket in Recents
+Description: Blanks Locket's thumbnail in Android's Recent Apps switcher without requiring biometric lock and without breaking in-app screenshots on Android 13+. [Toggle in Settings: Live, default OFF]
+Enabled: true
+
+Index: 1152
+Name: Screenshot & recording privacy
+Description: Blocks Android 14+ screenshot detection callbacks, strips FLAG_SECURE restrictions, and disables Sentry UI screenshot capture. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1153
+Name: Unlock Groups chat, creation & Rollcall
+Description: Unlocks Locket Group Chat & Group Creation (groups_feature_mode=enabled), raises the client group member cap, and enables Weekly Rollcall, Privacy Choices settings, and upload-failure alerts. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: groupsUserLimitCap
+	Description: Maximum group member cap advertised by client Remote Config (10–100; server may still enforce its own ceiling).
+	Required: false
+	Key: groupsUserLimitCap
+	Default: 30
+	Type: String
+
+Index: 1154
+Name: Unsend & delete
+Description: Unlocks Group Chat message unsend, removes the 24-hour DM unsend limit, and enables deleting any History moment. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: skipConfirmation
+	Description: Unsend messages and delete moments immediately on tap without showing a confirmation dialog.
+	Required: false
+	Key: skipConfirmation
+	Default: false
+	Type: String
+
+Index: 1155
+Name: Show usernames in friend lists
+Description: Always displays each account's @username under their display name in friend search results and suggestions. [Patch-time only]
+Enabled: true
+
+Index: 1156
+Name: Bypass Play Integrity for username search
+Description: Fixes @username friend search on non-root patched APKs without Play Integrity by resolving via locket.cam & fetchUserV2 when App Check is unavailable. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1157
+Name: Settings menu
+Description: Adds a Locket-styled 'Locket Patches' bottom sheet inside Locket's Support settings to toggle patches live or on restart, plus a master Pause all patches switch.
+Enabled: true
+Options:
+	Title: defaultLogMode
+	Description: Initial logging level on first launch (can also be changed live anytime in Locket Patches settings).
+	Required: true
+	Key: defaultLogMode
+	Default: standard
+	Possible values:
+		off (Off (No bug logs or crash recording))
+		standard (Standard (Default))
+		detailed (Detailed (Verbose hook, bridge & video traces))
+	Type: String
+
+Index: 1158
+Name: VIP friends incoming auto-save
+Description: Star chosen VIP friends in Settings to automatically archive their incoming photos & videos in full resolution to DCIM/Locket/VIP with deduplication. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: vipSubfolder
+	Description: Keeps VIP friends' auto-saved moments in a dedicated VIP album folder.
+	Required: false
+	Key: vipSubfolder
+	Default: true
+	Type: String
+
+Index: 1159
+Name: Bulk save moments
+Description: Batch-downloads loaded History photos and videos in full quality to DCIM/Locket with original capture timestamps, friend/scope filters, and duplicate skip tracking. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1160
+Name: Remove share watermarks
+Description: Strips Locket overlay watermarks from shared History and Moment images while preserving normal saving and scaling. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1161
+Name: Save & share any moment
+Description: Unlocks History sharing on restricted/celebrity accounts, exports raw video Memories as MP4, and removes Rewind watermarks. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1162
+Name: AMOLED black & custom backdrop theme
+Description: Overrides Locket's dynamic feed & history backdrop colors live to Pure AMOLED Black (#000000) or 6 curated dark palettes with zero restart. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: backdropThemePreset
+	Description: Fixed dark color surface used when AMOLED backdrop theme is turned ON (live switchable).
+	Required: false
+	Key: backdropThemePreset
+	Default: amoled_black
+	Possible values:
+		amoled_black (AMOLED Pure Black (#000000))
+		midnight_navy (Midnight Navy (#070D19))
+		obsidian_gray (Obsidian Dark (#111216))
+		rose_noir (Rose Noir (#170910))
+		emerald_night (Emerald Night (#07140E))
+		warm_espresso (Warm Espresso (#160F0A))
+		royal_indigo (Royal Indigo (#0E0A1D))
+	Type: String
+
+Index: 1163
+Name: App icon studio (35 icons)
+Description: Adds a visual 35-icon launcher picker (Gold, 3D Pastel, Neon, Waves, Flowers, Gems & Year of the Horse) inside Settings and prevents automatic icon resets. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1164
+Name: Frosted background blur
+Description: Enables Locket's frosted glass background blur across navigation bars, reply bars, and sheets. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1165
+Name: Long-press copy captions
+Description: Long-press any moment caption to copy it to your clipboard, and enables copying captions on Group Chat moments from the chat menu. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1166
+Name: Global custom app font
+Description: Replaces Locket's typography globally with 6 curated styles or your own imported .ttf / .otf font file via Font Studio. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: defaultFont
+	Description: Initial custom font family (also live-previewable and customizable with .ttf/.otf files in Locket X0R Font Studio).
+	Required: false
+	Key: defaultFont
+	Default: system
+	Possible values:
+		system (Locket Default (Off))
+		serif (Elegant Serif)
+		monospace (Tech Monospace)
+		sans_condensed (Condensed Sans)
+		casual (Casual Rounded)
+		sans_thin (Thin Editorial)
+	Type: String
+	
+	Title: boldWeight
+	Description: Applies bolder weight to the custom font for higher contrast legibility.
+	Required: false
+	Key: boldWeight
+	Default: false
+	Type: String
+
+Index: 1167
+Name: Custom app name
+Description: Changes Locket's home-screen launcher name (for example 'Locket X0R' or 'Locket Gold') without changing the package ID. [Patch-time opt-in]
+Enabled: false
+Options:
+	Title: appName
+	Description: Custom display name shown under the Locket icon on your home screen.
+	Required: true
+	Key: appName
+	Default: Locket X0R
+	Type: String
+
+Index: 1168
+Name: Default start tab
+Description: Lets you choose whether a plain launcher cold start opens Camera, History, or Chat without affecting widget taps, notifications, or deep links. [Toggle in Settings: Restart]
+Enabled: true
+Options:
+	Title: defaultTab
+	Description: Initial tab opened on a plain launcher cold start (can also be changed anytime in Locket Patches settings).
+	Required: true
+	Key: defaultTab
+	Default: camera
+	Possible values:
+		camera (Camera (Stock))
+		history (History feed)
+		chat (Chat)
+	Type: String
+
+Index: 1169
+Name: Disable haptic feedback
+Description: Disables vibration and haptic feedback across camera, tabs, and buttons. [Toggle in Settings: Restart (defaults OFF)]
+Enabled: true
+
+Index: 1170
+Name: FlashList fast gallery
+Description: Enables Locket's high-performance FlashList gallery grid recycler for smoother 120Hz scrolling in History. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1171
+Name: Full-res avatar viewer & save
+Description: Long-press any profile avatar in chats, headers, or friend lists to preview it in full resolution and save it to Pictures/Locket. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1172
+Name: Hide Rollcall banners
+Description: Hides intrusive Rollcall promotional banners on the Home camera and Profile screens without breaking friends' Rollcall posts. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1173
+Name: Hide upgrade and invite prompts
+Description: Hides Gold subscription banners, feature discovery popups, settings upsells, and rewarded referral prompts. [Toggle in Settings: Restart]
+Enabled: true
+
+Index: 1174
+Name: High refresh rate (120Hz)
+Description: Locks Locket's display window to your screen's highest supported refresh rate (120Hz/144Hz, or optional 90Hz/60Hz cap) to prevent OEM 60Hz throttling. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: refreshMode
+	Description: Preferred display refresh rate mode requested on MainActivity (live customizable in Settings).
+	Required: false
+	Key: refreshMode
+	Default: max
+	Possible values:
+		max (Maximum Hz (120Hz / 144Hz))
+		hz90 (Balanced (90Hz cap))
+		hz60 (Battery saver (60Hz cap))
+	Type: String
+
+Index: 1175
+Name: Bypass forced updates
+Description: Prevents forced update dialogs, Google Play in-app update flows, and automatic review prompts. [Toggle in Settings: Live (native Play update flow)]
+Enabled: true
+
+Index: 1176
+Name: Disable Play Store auto-updates
+Description: Sets manifest versionCode to Int.MAX_VALUE so Google Play never overwrites patched Locket, while returning the genuine versionCode inside the app. [Patch-time opt-in]
+Enabled: false
+
+Index: 1177
+Name: Minimalist home-screen widget
+Description: Turns Locket's home-screen widget into a clean minimalist photo frame by selectively hiding caption overlays, sender avatar, unread/streak badges, or decorative frames live. [Toggle in Settings: Live, default OFF]
+Enabled: true
+Options:
+	Title: hideCaptions
+	Description: Hides text, music, weather, location, and review overlays on the home-screen widget.
+	Required: false
+	Key: hideCaptions
+	Default: true
+	Type: String
+	
+	Title: hideSenderAvatar
+	Description: Hides the sender's circular profile photo in the bottom-left corner of the widget.
+	Required: false
+	Key: hideSenderAvatar
+	Default: false
+	Type: String
+	
+	Title: hideBadges
+	Description: Hides the top-right unread count pill and top-left streak flame badge on the widget.
+	Required: false
+	Key: hideBadges
+	Default: true
+	Type: String
+	
+	Title: hideFrame
+	Description: Strips decorative seasonal/Gold borders around the home-screen widget photo.
+	Required: false
+	Key: hideFrame
+	Default: false
+	Type: String
+
+Index: 1178
+Name: Quick Settings tile & launcher shortcuts
+Description: Registers a non-root Android Quick Settings 'Locket Snap' tile in the status shade and 4 app-icon long-press shortcuts (Quick Camera, History, Chat, Locket Settings). [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1179
+Name: VIP home widget, slideshow & frames
+Description: Pin VIP or Favorite photos onto the home-screen widget with rotating slideshow and Gold Glow, Neon Cyber or Polaroid frames. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: vipWidgetMode
+	Description: Controls whether the home widget stays stock or displays VIP/Favorite photos.
+	Required: false
+	Key: vipWidgetMode
+	Default: off
+	Possible values:
+		off (Off (Stock feed))
+		vip_latest (Latest VIP Photo Only)
+		vip_slideshow (VIP Photo Slideshow)
+		favorites_slideshow (Pinned Favorites Slideshow)
+	Type: String
+	
+	Title: vipWidgetFrame
+	Description: Decorative frame painted around the widget photo.
+	Required: false
+	Key: vipWidgetFrame
+	Default: none
+	Possible values:
+		none (None (Clean))
+		gold_glow (Gold Glow Border)
+		neon_cyber (Neon Cyber Glow)
+		polaroid (Classic Polaroid VIP)
+	Type: String
+
+Index: 1180
+Name: Battery-aware widget refresh throttle
+Description: Automatically relaxes home-screen widget background polling to 60 minutes when Android Battery Saver is active or battery drops to <=15%, without mutating your saved refresh interval. [Toggle in Settings: Live]
+Enabled: true
+
+Index: 1181
+Name: Widget refresh control
+Description: Customize the home-screen widget background refresh interval (0 = Manual only, 1-14 min AlarmManager, 15-720 min WorkManager) with live rescheduling. [Toggle in Settings: Live]
+Enabled: true
+Options:
+	Title: refreshIntervalMinutes
+	Description: 0 = Manual only (push notifications still refresh the widget), 1-14 = AlarmManager (Doze may defer), 15-720 = WorkManager (live customizable in settings).
+	Required: false
+	Key: refreshIntervalMinutes
+	Default: 15
+	Type: String
+	
+	Title: stealthOpen
+	Description: Open directly to the camera when tapping the home-screen widget without auto-launching Catch Up or logging opened_from_widget analytics (live toggleable in settings).
+	Required: false
+	Key: stealthOpen
+	Default: false
+	Type: String
+
+Index: 1182
+Name: Widget Shuffle, Privacy Blur Tile & .zaxor Backup
+Description: Adds 1-tap Home Widget memory shuffle, a Quick Settings 'Blur Widget' privacy tile, and passphrase-encrypted AES-256-GCM .zaxor All-in-One archive backup bundling Settings, custom LUTs & Fonts. [Toggle in Settings: Live]
+Enabled: true

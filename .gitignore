@@ -1,0 +1,25 @@
+# Large downloaded binaries & build outputs (published via GitHub Releases instead)
+apk/*.xapk
+apk/*.apk
+apk/*.apkm
+apk/*.part*
+dist/*.apk
+dist/patch-result.json
+tools/*.jar
+tools/*.mpp
+tools/morphe-data/
+tmp/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Signing secrets — NEVER commit keystores
+*.keystore
+*.jks
+*.p12
+
+# OS / IDE noise
+.DS_Store
+Thumbs.db
+*.log
